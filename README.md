@@ -1,3 +1,9 @@
+## CONTRACT ADDRESS
+0xd23ce280FfEd6e7D77C4D40bE7eC0A2482D92A8f
+sourcify: ** https://repo.sourcify.dev/534352/0xd23ce280FfEd6e7D77C4D40bE7eC0A2482D92A8f **
+
+
+
 ## OVERVIEW
 Trust Vault is a secure digital wallet and escrow platform designed to make online transactions safer and more transparent. Built on the Scroll blockchain, Trust Vault helps freelancers, online shoppers, and community groups manage money with confidence by introducing trust, accountability, and clarity into digital payments.
 
